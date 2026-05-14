@@ -1,0 +1,43 @@
+{
+  "provider": {
+    "providerCode": "MANDIANT",
+    "sourceType": "COMMERCIAL_FEED",
+    "name": "Mandiant Threat Intelligence"
+  },
+  "indicators": [
+    {
+      "indicatorValue": "stealer-command.io",
+      "indicatorType": "DOMAIN",
+      "severity": "HIGH",
+      "confidenceScore": 91,
+      "eventCount": 98,
+      "detectionCount": 195,
+      "metadata": {
+        "riskScore": 57
+      }
+    },
+    {
+      "indicatorValue": "45.155.205.14",
+      "indicatorType": "IP",
+      "severity": "CRITICAL",
+      "confidenceScore": 95,
+      "eventCount": 112,
+      "detectionCount": 355,
+      "metadata": {
+        "riskScore": 46
+      }
+    },
+    {
+      "indicatorValue": "credential-harvester.zip",
+      "indicatorType": "FILE_HASH",
+      "severity": "MEDIUM",
+      "confidenceScore": 73,
+      "eventCount": 139,
+      "detectionCount": 152,
+      "metadata": {
+        "riskScore": 55
+      }
+    }
+  ],
+  "trustScore": 94
+}

@@ -1,0 +1,43 @@
+{
+  "provider": {
+    "providerCode": "CROWDSTRIKE",
+    "sourceType": "COMMERCIAL_FEED",
+    "name": "CrowdStrike Threat Intelligence"
+  },
+  "indicators": [
+    {
+      "indicatorValue": "185.22.33.11",
+      "indicatorType": "IP",
+      "severity": "HIGH",
+      "confidenceScore": 87,
+      "eventCount": 69,
+      "detectionCount": 179,
+      "metadata": {
+        "riskScore": 55
+      }
+    },
+    {
+      "indicatorValue": "malicious-domain.net",
+      "indicatorType": "DOMAIN",
+      "severity": "CRITICAL",
+      "confidenceScore": 92,
+      "eventCount": 163,
+      "detectionCount": 155,
+      "metadata": {
+        "riskScore": 43
+      }
+    },
+    {
+      "indicatorValue": "payload-dropper.exe",
+      "indicatorType": "FILE_HASH",
+      "severity": "HIGH",
+      "confidenceScore": 78,
+      "eventCount": 56,
+      "detectionCount": 328,
+      "metadata": {
+        "riskScore": 61
+      }
+    }
+  ],
+  "trustScore": 91
+}

@@ -1,0 +1,23 @@
+services:
+  postgres:
+    image: postgres:15
+    container_name: threat_intelligence_postgres
+    environment:
+      POSTGRES_DB: threatdb
+      POSTGRES_USER: threatuser
+      POSTGRES_PASSWORD: threatpass
+    ports:
+      - "6432:5432"
+    volumes:
+      - ./postgres-init:/docker-entrypoint-initdb.d
+
+  localstack:
+    build:
+      context: ./localstack/custom
+    container_name: threat_intelligence_localstack
+    environment:
+      - SERVICES=s3,sqs,sns
+      - EDGE_PORT=4566
+      - DEFAULT_REGION=us-east-1
+    ports:
+      - "4566:4566"
